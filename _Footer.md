@@ -1,0 +1,1 @@
+Copyright © 2016 Giau Tran Minh, License: MIT
